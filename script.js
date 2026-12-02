@@ -291,7 +291,7 @@ const productos = [
   {"codigo":"30066","descripcion":"J WALKER 18 6x750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30009","descripcion":"J WALKER BLUE LABEL 18 6x750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30029","descripcion":"J WALKER GREEN 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
-  {"codigo":"30010","descripcion":"J&B RARE 6X750","unidades_x_bulto":12,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"30010","descripcion":"J&B RARE 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30085","descripcion":"J&B YELLOW 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30004","descripcion":"JW BLACK LABEL 12x1000","unidades_x_bulto":12,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30003","descripcion":"JW BLACK LABEL 12x750","unidades_x_bulto":12,"proveedor":"GRUPO PEÑAFLOR SA"},
@@ -998,7 +998,7 @@ actualizarVista();
 // Si cambiás APP_VERSION, cambiá también el "?v=" de script.js en index.html: el aviso compara los dos.
 // Consultar necesita conexión; sin conexión no hace nada y se sigue trabajando normal (los conteos están en el celular).
 // ============================
-const APP_VERSION = '1.20';
+const APP_VERSION = '1.21';
 (function mostrarVersion() {
     const h = document.querySelector('.app-header h1');
     if (h) h.insertAdjacentHTML('beforeend', ` <small class="app-version">v${APP_VERSION}</small>`);
@@ -1044,7 +1044,8 @@ const CHANGELOG = [
     { version: '1.17', fecha: '12/11/2026', items: ['Nuevo: esta ventana te cuenta qué cambió cada vez que COUNT se actualiza.'] },
     { version: '1.18', fecha: '12/11/2026', items: ['Pantalla de inicio nueva: primero elegís el proveedor y después buscás y cargás los productos.', 'El proveedor se ve grande arriba mientras contás, con cuántos productos cargaste.', '"Guardar" es ahora el botón principal y muestra cuántos productos cargaste. "Nuevo" quedó más discreto.'] },
     { version: '1.19', fecha: '12/11/2026', items: ['La pantalla de inicio ahora muestra el logo de Highland Code.', 'COUNT tiene ícono propio en la pestaña y en el acceso directo del teléfono (si ya tenías el acceso directo, borralo y volvelo a crear para verlo).'] },
-    { version: '1.20', fecha: '02/12/2026', items: ['Se agregaron 12 productos de Grupo Peñaflor que faltaban (Smirnoff, Trapiche, Dadá, Yes. Si. Oui. Ja., entre otros).'] }
+    { version: '1.20', fecha: '02/12/2026', items: ['Se agregaron 12 productos de Grupo Peñaflor que faltaban (Smirnoff, Trapiche, Dadá, Yes. Si. Oui. Ja., entre otros).'] },
+    { version: '1.21', fecha: '02/12/2026', items: ['Corregido: J&B Rare 6x750 trae 6 unidades por bulto (antes figuraba 12).'] }
 ];
 const LS_NOVEDADES_VISTAS = 'count_novedades_vistas_v1';
 const MAX_NOVEDADES_VISIBLES = 4;
