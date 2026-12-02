@@ -149,6 +149,7 @@ const productos = [
   {"codigo":"60018","descripcion":"ANTARES LAGER LATA 6X473","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"60021","descripcion":"ANTARES LAGER PORRON 6X330","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30268","descripcion":"ANTARES LATA CARAVANA 6 X 473ML","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"30299","descripcion":"ANTARES LATA HONEY 6 X 473ML","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30275","descripcion":"ANTARES LATA IPA 6 X 473ML","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30329","descripcion":"ANTARES LATA KOLSCH 6 X 473ML","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30343","descripcion":"ANTARES LATA SCOTCH 6 X 473ML","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
@@ -173,10 +174,13 @@ const productos = [
   {"codigo":"80022","descripcion":"COLECCION PRIVADA MALBEC","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"80024","descripcion":"COLECCION PRIVADA MERLOT 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"80025","descripcion":"COLECCION PRIVADA PINOT 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"41681","descripcion":"D.DAVID TANNAT 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74728","descripcion":"DADA 7 ORANGE BITTER 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74446","descripcion":"DADA 7 SWEET  6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74505","descripcion":"DADA ART CABERNET 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74504","descripcion":"DADA ART MALBEC 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"74890","descripcion":"DADÁ BLANCO DE VERANO 4x6x355","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"74912","descripcion":"DADA BLANCO DE VERANO 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74567","descripcion":"DADA ESPUMANTE MARACUYA 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74473","descripcion":"DADA ESPUMANTE ROS6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74813","descripcion":"DADA EXTRA BRUT 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
@@ -192,6 +196,7 @@ const productos = [
   {"codigo":"74830","descripcion":"DADA SIDRA 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74886","descripcion":"DADA SWEET RED LOW DADA 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74883","descripcion":"DADA SWEET WHITE LOW DADA 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"74911","descripcion":"DADA TINTO DE VERANO 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74714","descripcion":"DADA WHITE MALBEC 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74686","descripcion":"DEMENCIAL MALBEC 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74687","descripcion":"DEMENCIAL PINOT NOIR 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
@@ -354,6 +359,7 @@ const productos = [
   {"codigo":"35108","descripcion":"SMF BC RUBYORANGE&LIME LATA 4X6X473","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"35104","descripcion":"SMF ICE GREENAPPLE LAT 4X6X473","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"35105","descripcion":"SMF ICE RED BERRIE LAT 4X6X473","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"35111","descripcion":"SMF ICE TROPICAL LATA 4X6X473","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30019","descripcion":"SMIRNOFF 21 DO 12X700","unidades_x_bulto":12,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"35093","descripcion":"SMIRNOFF BC GRAPEF.&LIME 6X700","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"35101","descripcion":"SMIRNOFF BC ORANGE & LIME 6X700","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
@@ -361,6 +367,7 @@ const productos = [
   {"codigo":"30020","descripcion":"SMIRNOFF GREEN APPLE DO 6X700","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"35103","descripcion":"SMIRNOFF ICE LATA 4X6X473","unidades_x_bulto":24,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30022","descripcion":"SMIRNOFF RASPBERRY DO 6X700","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"30146","descripcion":"SMIRNOFF RASPBERRY EMO FLAV 6X700","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30135","descripcion":"SMIRNOFF TAMARINDO 6 X 700","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30131","descripcion":"SMIRNOFF TROPICAL FRUITS 6X700","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30065","descripcion":"SMIRNOFF WATERMELON 6X700","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
@@ -402,12 +409,17 @@ const productos = [
   {"codigo":"74415","descripcion":"TRAPICHE RESERVA CABSAU 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74421","descripcion":"TRAPICHE RESERVA CHARD 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74419","descripcion":"TRAPICHE RESERVA MALBEC 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"74422","descripcion":"TRAPICHE RESERVA MERLOT 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"74420","descripcion":"TRAPICHE RESERVA SYRAH 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74587","descripcion":"TRAPICHE TERRIOR SERIES F ORELLANA 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"74708","descripcion":"TRAPICHE TERROIR SERIES COLETTO","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"54022","descripcion":"UNANIME TINTO 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"35097","descripcion":"VAT 69 APPLE X700","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"20161","descripcion":"VIEJO SOLAR MAGN. TINTO 6X1125","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30023","descripcion":"WHITE HORSE DO 12X750","unidades_x_bulto":12,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"74908","descripcion":"YES. SI. OUI. JA. BLEN DE ROSE 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"74906","descripcion":"YES. SI. OUI. JA. BLEND DE TINTAS 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
+  {"codigo":"74907","descripcion":"YES.SI.OUI.JA. BLEND DE BLANCA 6X750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30054","descripcion":"ZACAPA CENT XO 6x750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"30018","descripcion":"ZACAPA CENTENARIO 6x750","unidades_x_bulto":6,"proveedor":"GRUPO PEÑAFLOR SA"},
   {"codigo":"11200008","descripcion":"Celusal Entrefina Estuche 1 Kg Pack X 12","unidades_x_bulto":12,"proveedor":"INDUSTRIAS QUIMICAS Y MINERAS TIMBO SA"},
@@ -986,7 +998,7 @@ actualizarVista();
 // Si cambiás APP_VERSION, cambiá también el "?v=" de script.js en index.html: el aviso compara los dos.
 // Consultar necesita conexión; sin conexión no hace nada y se sigue trabajando normal (los conteos están en el celular).
 // ============================
-const APP_VERSION = '1.19';
+const APP_VERSION = '1.20';
 (function mostrarVersion() {
     const h = document.querySelector('.app-header h1');
     if (h) h.insertAdjacentHTML('beforeend', ` <small class="app-version">v${APP_VERSION}</small>`);
@@ -1032,6 +1044,7 @@ const CHANGELOG = [
     { version: '1.17', fecha: '12/11/2026', items: ['Nuevo: esta ventana te cuenta qué cambió cada vez que COUNT se actualiza.'] },
     { version: '1.18', fecha: '12/11/2026', items: ['Pantalla de inicio nueva: primero elegís el proveedor y después buscás y cargás los productos.', 'El proveedor se ve grande arriba mientras contás, con cuántos productos cargaste.', '"Guardar" es ahora el botón principal y muestra cuántos productos cargaste. "Nuevo" quedó más discreto.'] },
     { version: '1.19', fecha: '12/11/2026', items: ['La pantalla de inicio ahora muestra el logo de Highland Code.', 'COUNT tiene ícono propio en la pestaña y en el acceso directo del teléfono (si ya tenías el acceso directo, borralo y volvelo a crear para verlo).'] },
+    { version: '1.20', fecha: '02/12/2026', items: ['Se agregaron 12 productos de Grupo Peñaflor que faltaban (Smirnoff, Trapiche, Dadá, Yes. Si. Oui. Ja., entre otros).'] }
 ];
 const LS_NOVEDADES_VISTAS = 'count_novedades_vistas_v1';
 const MAX_NOVEDADES_VISIBLES = 4;
