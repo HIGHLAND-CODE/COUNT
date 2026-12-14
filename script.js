@@ -594,7 +594,67 @@ const productos = [
   {"codigo":"300063097","descripcion":"TWISTOS MINIT QUESO 95GX30X1","unidades_x_bulto":30,"proveedor":"Pepsico de Argentina SRL"},
   {"codigo":"1500017881","descripcion":"ZAPATERA MESH","unidades_x_bulto":1,"proveedor":"Pepsico de Argentina SRL"},
   {"codigo":"22900001","descripcion":"Pepas Terepin 14x400g","unidades_x_bulto":14,"proveedor":"PRODUCTOS EMERY S.A"},
-  {"codigo":"12100024","descripcion":"Spring Pop Tradicional X 36 Unid","unidades_x_bulto":18,"proveedor":"Spring Pop (proveedor 30)"}
+  {"codigo":"12100024","descripcion":"Spring Pop Tradicional X 36 Unid","unidades_x_bulto":18,"proveedor":"Spring Pop (proveedor 30)"},
+  {"codigo":"11302210","descripcion":"TOKKE DULCE DE LECHE 24 X 72GR","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302212","descripcion":"TOKKE CON LECHE Y MANÍ X24X62GR","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302211","descripcion":"TOKKE CHOCOLATE CON LECHE X24X60GR","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302219","descripcion":"TOKKE BCO DDL 24X72","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302214","descripcion":"TOKKE LECHE Y MANI CUARTETO 40UX1","unidades_x_bulto":40,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302511","descripcion":"TODDY CHOCOL RELLENO MOUSSE 10UX","unidades_x_bulto":6,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302512","descripcion":"TODDY CHOCOL RELLENO MILK 10X60G","unidades_x_bulto":6,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302513","descripcion":"TODDY CHOCOL BCO CON COOKIES 10U","unidades_x_bulto":6,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302357","descripcion":"ALFAJOR TODDY MOUSSE 24UX50G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302363","descripcion":"ALFAJOR TODDY BCO MOUSSE 24UX50G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302035","descripcion":"TODDY BARRA DE CEREAL 20 X 21GR","unidades_x_bulto":120,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11301963","descripcion":"TODDY BOLITA CHOCOLATE 16 X 200GR","unidades_x_bulto":16,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302517","descripcion":"FULL MANI CHOCOL 15UX30G","unidades_x_bulto":8,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302508","descripcion":"FULL MANÍ CHOCOLATE 10UX90G","unidades_x_bulto":6,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302510","descripcion":"FULL MANÍ CHOCOLATE 20U X 150 GRS","unidades_x_bulto":20,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302506","descripcion":"CHOCOLATE FULL MANI RELLENO 8X140Gr","unidades_x_bulto":1,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302507","descripcion":"CHOCOLATE FULL MANÍ RELLENO 10X110 GRS","unidades_x_bulto":60,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302247","descripcion":"GEORGALOS CHOCOLATÍN CON LECHE X40X8GR","unidades_x_bulto":480,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11300273","descripcion":"FLYNN CARAMELO T FRUTI 70 X 8GR","unidades_x_bulto":12,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11300265","descripcion":"FLYNN CARAMELO BANANA 70X8GRS","unidades_x_bulto":12,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11300284","descripcion":"FLYNN CARAMELO MANZ 70X8G","unidades_x_bulto":12,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11300285","descripcion":"FLYNN CARAMELO FRUTILL 70X8G","unidades_x_bulto":12,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302963","descripcion":"CHUPETIN FLYNN CEREZA 24UX18GR","unidades_x_bulto":18,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302981","descripcion":"FLYNN CHUPETIN UVA 18BX24X18GR","unidades_x_bulto":18,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11301982","descripcion":"FLYNN PAFF CEREAL CARAMELO 16X200G","unidades_x_bulto":16,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11325800","descripcion":"PALITOS DE LA SELVA 2020 12x660g","unidades_x_bulto":12,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11325808","descripcion":"PALITOS DE LA SELVA MARSHMALLOW 12X24X12G","unidades_x_bulto":12,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302987","descripcion":"CHUP PAL DE LA SELVA 18X24X18G","unidades_x_bulto":18,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11326400","descripcion":"MANTECOL IMP. BAJO SODIO 21 40X111G","unidades_x_bulto":40,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11326600","descripcion":"MANTECOL MARM BAJO SODIO 40 X111G","unidades_x_bulto":40,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11327011","descripcion":"Mantecol Cafe 40x111g","unidades_x_bulto":40,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11327012","descripcion":"Mantecol Coco 40x111g","unidades_x_bulto":40,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11327013","descripcion":"Mantecol Caramel 40x111g","unidades_x_bulto":40,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11364200","descripcion":"MANTECOL BARRA BAJO SODIO 9X64G","unidades_x_bulto":9,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11301984","descripcion":"MANTECOL ALMOHADITAS 16UX180G","unidades_x_bulto":16,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302646","descripcion":"ALFAJOR MANTECOL TRIPLE 20X60G","unidades_x_bulto":20,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302002","descripcion":"FLOW FRUTOS DEL BOSQUE 20X23G","unidades_x_bulto":6,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302004","descripcion":"FLOW YOGHURT 20UX27G","unidades_x_bulto":6,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11302005","descripcion":"FLOW MANZANA 20UX21G","unidades_x_bulto":6,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11301502","descripcion":"FLOW GRANOLA CON SEMILLAS 20U X23G","unidades_x_bulto":6,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11301983","descripcion":"FLOW GRANOLA CHOCO 20UX320G","unidades_x_bulto":20,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11301962","descripcion":"FLOW GRANOLA 5 SEMILLAS 20UX32G","unidades_x_bulto":20,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11301954","descripcion":"Granola c/ pasas Fc geo 20x320","unidades_x_bulto":20,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11301960","descripcion":"FLOW CER ALMOHAD FRUTILLA 32 X180","unidades_x_bulto":32,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11301988","descripcion":"FLOW CEREAL HONEY CRUNCH 16X180G","unidades_x_bulto":16,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11343906","descripcion":"CAR. FULLMINT CHERRY MENTA 24X12X28G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11343097","descripcion":"CAR. FULLMINT MIEL MENTA 24X12X28G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11343910","descripcion":"CAR.FULLMINT NARANJA MENTA 24X12X28G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11343911","descripcion":"CAR. FULLMINT MENTA STRONG 24X12X28G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11343912","descripcion":"CAR. FULLMINT MIX DE FRUTAS 24X12X28G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11343907","descripcion":"CAR. FULLMINT CHOCO MENTA 24X12X28G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11343908","descripcion":"CAR. FULLMINT MENTA 24X12X28G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
+  {"codigo":"11400215","descripcion":"DON SATUR  BIZCOCHOS AGRIDULCES 30X200G","unidades_x_bulto":1,"proveedor":"DON SATUR S R L"},
+  {"codigo":"11200024","descripcion":"RINSAL GRUESA 1K X10","unidades_x_bulto":10,"proveedor":"INDUSTRIAS QUIMICAS Y MINERAS TIMBO SA"},
+  {"codigo":"11100008","descripcion":"Suerox Naranja Dulce 6x 630ml","unidades_x_bulto":6,"proveedor":"GENOMMA LABORATORIES ARGENTINA S.A."},
+  {"codigo":"11522012","descripcion":"CHOCOLATADA FANTOCHE LIKE 18 X 200ML","unidades_x_bulto":1,"proveedor":"DIELO S.A"},
+  {"codigo":"1500011841","descripcion":"Modular 2N50","unidades_x_bulto":1,"proveedor":"Pepsico de Argentina SRL"},
+  {"codigo":"1500017241","descripcion":"TIRA 8 PINZAS","unidades_x_bulto":1,"proveedor":"Pepsico de Argentina SRL"},
+  {"codigo":"1500017242","descripcion":"TIRA 12 PINZAS","unidades_x_bulto":1,"proveedor":"Pepsico de Argentina SRL"},
+  {"codigo":"1832542","descripcion":"Exh Caja pehuamar","unidades_x_bulto":1,"proveedor":"BUHL SA"}
 ];
 
 
@@ -998,7 +1058,7 @@ actualizarVista();
 // Si cambiás APP_VERSION, cambiá también el "?v=" de script.js en index.html: el aviso compara los dos.
 // Consultar necesita conexión; sin conexión no hace nada y se sigue trabajando normal (los conteos están en el celular).
 // ============================
-const APP_VERSION = '1.21';
+const APP_VERSION = '1.22';
 (function mostrarVersion() {
     const h = document.querySelector('.app-header h1');
     if (h) h.insertAdjacentHTML('beforeend', ` <small class="app-version">v${APP_VERSION}</small>`);
@@ -1045,7 +1105,8 @@ const CHANGELOG = [
     { version: '1.18', fecha: '12/11/2026', items: ['Pantalla de inicio nueva: primero elegís el proveedor y después buscás y cargás los productos.', 'El proveedor se ve grande arriba mientras contás, con cuántos productos cargaste.', '"Guardar" es ahora el botón principal y muestra cuántos productos cargaste. "Nuevo" quedó más discreto.'] },
     { version: '1.19', fecha: '12/11/2026', items: ['La pantalla de inicio ahora muestra el logo de Highland Code.', 'COUNT tiene ícono propio en la pestaña y en el acceso directo del teléfono (si ya tenías el acceso directo, borralo y volvelo a crear para verlo).'] },
     { version: '1.20', fecha: '02/12/2026', items: ['Se agregaron 12 productos de Grupo Peñaflor que faltaban (Smirnoff, Trapiche, Dadá, Yes. Si. Oui. Ja., entre otros).'] },
-    { version: '1.21', fecha: '02/12/2026', items: ['Corregido: J&B Rare 6x750 trae 6 unidades por bulto (antes figuraba 12).'] }
+    { version: '1.21', fecha: '02/12/2026', items: ['Corregido: J&B Rare 6x750 trae 6 unidades por bulto (antes figuraba 12).'] },
+    { version: '1.22', fecha: '14/12/2026', items: ['Se agregaron 60 productos que estaban en Gescom de VSB y P&P y faltaban en COUNT (Georgalos: Toddy, Tokke, Mantecol, Flow, Fullmint, entre otros). Se corrigieron las unidades por bulto de 30 productos de P&P que estaban en 1 (Georgalos: Tokke, Flow, Flynn, Fullmint, Toddy, entre otros).'] }
 ];
 const LS_NOVEDADES_VISTAS = 'count_novedades_vistas_v1';
 const MAX_NOVEDADES_VISIBLES = 4;
