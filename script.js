@@ -647,7 +647,6 @@ const productos = [
   {"codigo":"11343912","descripcion":"CAR. FULLMINT MIX DE FRUTAS 24X12X28G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
   {"codigo":"11343907","descripcion":"CAR. FULLMINT CHOCO MENTA 24X12X28G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
   {"codigo":"11343908","descripcion":"CAR. FULLMINT MENTA 24X12X28G","unidades_x_bulto":24,"proveedor":"GEORGALOS HNOS S A I C A"},
-  {"codigo":"11400215","descripcion":"DON SATUR  BIZCOCHOS AGRIDULCES 30X200G","unidades_x_bulto":1,"proveedor":"DON SATUR S R L"},
   {"codigo":"11200024","descripcion":"RINSAL GRUESA 1K X10","unidades_x_bulto":10,"proveedor":"INDUSTRIAS QUIMICAS Y MINERAS TIMBO SA"},
   {"codigo":"11100008","descripcion":"Suerox Naranja Dulce 6x 630ml","unidades_x_bulto":6,"proveedor":"GENOMMA LABORATORIES ARGENTINA S.A."},
   {"codigo":"11522012","descripcion":"CHOCOLATADA FANTOCHE LIKE 18 X 200ML","unidades_x_bulto":1,"proveedor":"DIELO S.A"},
@@ -1058,7 +1057,7 @@ actualizarVista();
 // Si cambiás APP_VERSION, cambiá también el "?v=" de script.js en index.html: el aviso compara los dos.
 // Consultar necesita conexión; sin conexión no hace nada y se sigue trabajando normal (los conteos están en el celular).
 // ============================
-const APP_VERSION = '1.22';
+const APP_VERSION = '1.23';
 (function mostrarVersion() {
     const h = document.querySelector('.app-header h1');
     if (h) h.insertAdjacentHTML('beforeend', ` <small class="app-version">v${APP_VERSION}</small>`);
@@ -1097,6 +1096,7 @@ window.addEventListener('online', buscarActualizacion);
 // El "visto hasta" se guarda en el celular, así que cada uno la ve una sola vez.
 // ============================
 const CHANGELOG = [
+    { version: '1.23', fecha: '14/12/2026', items: ['Se quitó el código 11400215 (Don Satur Agridulces), que estaba repetido: el correcto es 10400215.'] },
     { version: '1.13', fecha: '12/11/2026', items: ['El catálogo de productos se actualizó igual que Gescom: 581 productos, con las unidades por bulto de 611.'] },
     { version: '1.14', fecha: '12/11/2026', items: ['Ahora podés corregir cada carga con el botón "Editar" (bultos, unidades sueltas y vencimiento). Funciona sin conexión.'] },
     { version: '1.15', fecha: '12/11/2026', items: ['Las cargas se ven en tarjetas más chicas: entran 3 por pantalla y la última queda arriba.', 'Si hay una versión nueva de COUNT, aparece un aviso con el botón "Actualizar". Tus conteos no se pierden.'] },
